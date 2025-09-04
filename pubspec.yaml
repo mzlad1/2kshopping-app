@@ -1,0 +1,65 @@
+name: shopping_2k
+description: 2K Shopping Mobile App
+
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.19.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+
+  # Navigation
+  go_router: ^13.2.0
+
+  # UI Components
+  modal_bottom_sheet: ^3.0.0
+  carousel_slider: ^5.1.1
+  flutter_staggered_grid_view: ^0.7.0
+
+  # Images & Icons
+  cached_network_image: ^3.3.0
+  flutter_svg: ^2.0.9
+
+  # Utilities
+  url_launcher: ^6.2.4
+  shared_preferences: ^2.2.2
+  http: ^1.1.0
+
+  # Animations
+  animations: ^2.0.11
+
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/banners/
+    - assets/images/categories/
+    - assets/images/logo/
+    - assets/images/products/
+    - assets/icons/
+    - assets/icons/categories/
+    - assets/icons/ui/
+    - assets/icons/wholesale/
+
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+        - asset: assets/fonts/Roboto-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700

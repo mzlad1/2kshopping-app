@@ -1,0 +1,142 @@
+# COMPLETE 2K SHOPPING FLUTTER APP
+
+## PROJECT STRUCTURE
+```
+lib/
+├── main.dart
+├── constants/
+│   ├── colors.dart
+│   ├── text_styles.dart
+│   └── dimensions.dart
+├── models/
+│   ├── product.dart
+│   ├── category.dart
+│   ├── cart_item.dart
+│   ├── user.dart
+│   ├── banner.dart
+│   └── wholesale_category.dart
+├── data/
+│   └── sample_data.dart
+├── providers/
+│   ├── cart_provider.dart
+│   ├── auth_provider.dart
+│   ├── products_provider.dart
+│   └── app_provider.dart
+├── widgets/
+│   ├── common/
+│   │   ├── app_header.dart
+│   │   ├── bottom_navigation.dart
+│   │   ├── product_card.dart
+│   │   ├── support_section.dart
+│   │   ├── whatsapp_button.dart
+│   │   └── sidebar_menu.dart
+│   └── forms/
+│       ├── quantity_selector.dart
+│       └── filter_dropdown.dart
+├── screens/
+│   ├── main_screen.dart
+│   ├── home/
+│   │   ├── home_screen.dart
+│   │   ├── categories_screen.dart
+│   │   └── wholesale_screen.dart
+│   ├── products/
+│   │   ├── product_list_screen.dart
+│   │   └── product_detail_screen.dart
+│   ├── cart/
+│   │   ├── cart_modal.dart
+│   │   └── cart_screen.dart
+│   ├── auth/
+│   │   ├── login_screen.dart
+│   │   ├── register_screen.dart
+│   │   └── business_signup_screen.dart
+│   └── profile/
+│       ├── account_screen.dart
+│       └── addresses_screen.dart
+└── utils/
+    └── helpers.dart
+```
+
+## ASSETS FOLDER STRUCTURE
+```
+assets/
+├── images/
+│   ├── products/
+│   │   ├── mutabal.jpg
+│   │   ├── cheese.jpg
+│   │   ├── saj_bread.jpg
+│   │   ├── fruit_cheese.jpg
+│   │   ├── popcorn.jpg
+│   │   ├── cheese_small.jpg
+│   │   ├── tahini.jpg
+│   │   ├── paratha.jpg
+│   │   ├── brown_saj.jpg
+│   │   └── burger_buns.jpg
+│   ├── categories/
+│   │   ├── bakery.png
+│   │   ├── beverages.png
+│   │   ├── deli.png
+│   │   ├── dairy.png
+│   │   └── special_care.png
+│   ├── banners/
+│   │   ├── tea_coffee.jpg
+│   │   ├── special_offer.jpg
+│   │   ├── soda.jpg
+│   │   ├── treats.jpg
+│   │   └── city_cafe.jpg
+│   └── logo/
+│       └── app_logo.png
+├── icons/
+│   ├── categories/
+│   │   ├── sale.png
+│   │   ├── under25.png
+│   │   ├── sweets.png
+│   │   ├── yummies.png
+│   │   ├── kitchen.png
+│   │   ├── drinks.png
+│   │   ├── biscuits.png
+│   │   ├── icecream.png
+│   │   ├── household.png
+│   │   ├── bread.png
+│   │   ├── crackers.png
+│   │   ├── pastries.png
+│   │   ├── softdrinks.png
+│   │   ├── coffee.png
+│   │   ├── kidsdrinks.png
+│   │   ├── juice.png
+│   │   ├── olives.png
+│   │   ├── mozzarella.png
+│   │   ├── cheese_icon.png
+│   │   ├── labneh.png
+│   │   ├── milk.png
+│   │   ├── eggs.png
+│   │   ├── yogurt.png
+│   │   ├── butter.png
+│   │   ├── personal.png
+│   │   ├── baby.png
+│   │   ├── pet.png
+│   │   └── toys.png
+│   ├── wholesale/
+│   │   ├── wholesale_drinks.png
+│   │   ├── wholesale_juice.png
+│   │   ├── wholesale_rice.png
+│   │   ├── wholesale_appetizers.png
+│   │   ├── wholesale_household.png
+│   │   ├── wholesale_biscuits.png
+│   │   ├── wholesale_chips.png
+│   │   ├── wholesale_coffee.png
+│   │   ├── wholesale_spices.png
+│   │   ├── wholesale_flavors.png
+│   │   ├── wholesale_tea.png
+│   │   ├── wholesale_cheese.png
+│   │   ├── wholesale_pasta.png
+│   │   ├── wholesale_frozen.png
+│   │   ├── wholesale_water.png
+│   │   └── wholesale_dried.png
+│   └── ui/
+│       ├── whatsapp.png
+│       └── placeholder.png
+└── fonts/
+    ├── Roboto-Regular.ttf
+    ├── Roboto-Medium.ttf
+    └── Roboto-Bold.ttf
+```
