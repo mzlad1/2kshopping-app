@@ -123,9 +123,6 @@ api_keys.dart
 tmp/
 temp/
 
-# Assets - KEEP THESE IN VERSION CONTROL
-# The assets folder contains images, fonts, and other resources
-# that should be tracked in version control
-# assets/ - DO NOT IGNORE
-!assets/
-!assets/**/*
+
+assets/
+assets/**/*
